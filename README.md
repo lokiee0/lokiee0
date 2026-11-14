@@ -6,6 +6,10 @@
 Passionate about building reliable systems, solving real-world engineering problems, and contributing to open source.
 </p>
 
+<p align="center">
+  <img src="https://views.lokieee.in/badge.svg?username=lokiee0&label=Profile%20views&color=0e75b6&style=flat" alt="lokiee0 profile views" />
+</p>
+
 ---
 
 ## 👨‍💻 About Me
