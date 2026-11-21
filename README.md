@@ -1,154 +1,50 @@
-<h1 align="center">Hi 👋, I'm Logesh K</h1>
-
-<h3 align="center">Junior DevOps Engineer • Full Stack Developer • Open Source Contributor</h3>
+<h1 align="center">Logesh K</h1>
 
 <p align="center">
-Passionate about building reliable systems, solving real-world engineering problems, and contributing to open source.
+  <b>DevOps Engineer · Cloud · Security</b><br/>
+  Coimbatore, India
 </p>
 
 <p align="center">
-  <img src="https://views.lokieee.in/badge.svg?username=lokiee0&label=Profile%20views&color=0e75b6&style=flat" alt="lokiee0 profile views" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 MCA Student at **KGiSL Institute of Information Management**
-- 💼 Currently working as a **Junior DevOps Engineer**
-- 🌱 Contributing to **Open Source** and continuously learning cloud-native technologies
-- 🔍 Interested in **Linux, Docker, DevOps, Networking, Monitoring, and System Design**
-- 🚀 Enjoy building full-stack applications and automation tools
-- 📫 Reach me at **klogeshkumar143@gmail.com**
-
----
-
-## 🚀 Current Focus
-
-- 🌍 Open Source Contributions
-- 🐳 Docker & Containerized Applications
-- 📈 Monitoring with Prometheus & Grafana
-- 📊 Product Analytics (Mixpanel)
-- ⚙️ Backend Development with Node.js
-- ☁️ Linux & DevOps Automation
-
----
-
-## 🛠️ Languages & Tools
-
-<p align="left">
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.typescriptlang.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://react.dev/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://nodejs.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.docker.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://git-scm.com/">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.linux.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.postgresql.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://redis.io/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://grafana.com/">
-<img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" width="40" height="40"/>
-</a>
-
-<a href="https://prometheus.io/">
-<img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" width="40" height="40"/>
-</a>
-
-<a href="https://nginx.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://azure.microsoft.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40" height="40"/>
-</a>
-
+  <a href="https://lokieee.in"><img src="https://img.shields.io/badge/Portfolio-lokieee.in-111?style=flat-square" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/logeshk874487"><img src="https://img.shields.io/badge/LinkedIn-logeshk874487-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:klogeshkumar143@gmail.com"><img src="https://img.shields.io/badge/Email-klogeshkumar143%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://views.lokieee.in/badge.svg?username=lokiee0&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
 
 ---
 
-## 🌟 Featured Projects
+### About
 
-### 🔹 Silent Eavesdropper
+I build and run reliable systems — containerized deployments, CI/CD pipelines, monitoring, and small security tools. MCA student at **KGiSL Institute of Information Management**, previously an **AWS & DevOps Intern** at Pumo Technovation and a **Cybersecurity Intern** at Senchola Technology Solutions.
 
-IoT security solution that monitors network traffic and protects insecure communication using transparent encryption.
+- **Working on:** monitoring (Prometheus, Grafana), containerized apps, Linux automation
+- **Learning:** Kubernetes and Infrastructure as Code
+- **Certified:** ISO/IEC 27001:2022 Lead Auditor · ISC2 Certified in Cybersecurity · Google IT Automation with Python
 
-**Tech Stack:** Python, Flask, Docker, AES-256, React, SQLite
+### Tech stack
 
----
-
-### 🔹 Mixpanel Analytics Integration
-
-Implemented end-to-end product analytics including custom events, funnels, dashboards, user properties, and event tracking across multiple modules.
-
-**Tech Stack:** Mixpanel, React, TypeScript, Node.js
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=lokiee0&show_icons=true&theme=github_dark&hide_border=true"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,githubactions,linux,nginx,prometheus,grafana&perline=10" alt="DevOps tools"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=python,bash,ts,js,nodejs,react,postgres,mysql,redis,git&perline=10" alt="Languages and data"/>
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lokiee0&theme=github-dark&hide_border=true"/>
-</p>
+### Projects
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokiee0&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| **Hornet** | Self-hosted uptime monitoring: checks HTTP/HTTPS endpoints and TCP ports, opens incidents, sends email and webhook alerts | TypeScript, Node.js |
+| **SmolVLM Image Captioning** | MLOps pipeline fine-tuning SmolVLM-256M with LoRA, with DVC, MLflow registry, MinIO, FastAPI serving and Grafana monitoring | Python, FastAPI, GitHub Actions |
+| **PortSentinel** | Detects TCP port scans in real time with dynamic thresholds and alert logging | Python, Scapy |
+| **Silent Eavesdropper** | IoT security tool that monitors network traffic and encrypts insecure communication transparently | Python, Flask, AES-256, Docker |
+| [**profile-views**](https://github.com/lokiee0/profile-views) | The views badge above: a self-hosted counter on a Cloudflare Worker + KV | JavaScript, Cloudflare Workers |
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lokiee0&theme=github-dark"/>
-</p>
+More on [lokieee.in/projects](https://lokieee.in/projects/).
 
----
+### GitHub stats
 
-## 🎯 Goals for 2026
-
-- 🚀 Contribute regularly to open source
-- ☁️ Strengthen DevOps and Cloud skills
-- 📦 Build production-ready full-stack applications
-- 🏗️ Learn Kubernetes and Infrastructure as Code
-- 🌍 Collaborate with developers worldwide
-
----
-
-## 📫 Connect With Me
-
-- 📧 **Email:** klogeshkumar143@gmail.com
-
-
----
-
-<p align="center">
-⭐ <b>Building reliable systems, contributing to open source, and learning every day.</b>
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lokiee0&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=lokiee0&theme=github-dark&hide_border=true" alt="GitHub streak"/>
 </p>
